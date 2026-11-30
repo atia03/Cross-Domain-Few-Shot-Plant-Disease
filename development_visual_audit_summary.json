@@ -1,0 +1,12 @@
+{
+  "visually_matching_pairs": 19,
+  "same_class_pairs": 14,
+  "cross_class_pairs": 5,
+  "unique_duplicate_groups": 19,
+  "unique_affected_image_records": 38,
+  "groups_with_label_conflicts": 5,
+  "independent_second_review": "PENDING",
+  "original_dataset_modified": false,
+  "historical_results_modified": false,
+  "audit_exhaustive": false
+}

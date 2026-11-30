@@ -1,0 +1,14 @@
+{
+  "reviewed_pairwise_links": 24,
+  "visually_matching_pairs": 24,
+  "same_class_pairs": 16,
+  "cross_class_pairs": 8,
+  "linked_image_groups": 23,
+  "unique_affected_development_records": 24,
+  "unique_affected_holdout_records": 23,
+  "status": "VISUAL_AUDIT_REQUIRES_SECOND_REVIEW",
+  "historical_results_modified": false,
+  "original_manifest_modified": false,
+  "all_other_duplicates_excluded": false,
+  "independent_holdout_certified": false
+}

@@ -1,0 +1,4 @@
+seed,classes,images,support_pool_images,query_images,support_families,query_families,group_overlap
+42,27,1580,1266,314,1204,302,0
+43,27,1580,1267,313,1204,302,0
+44,27,1580,1266,314,1204,302,0
