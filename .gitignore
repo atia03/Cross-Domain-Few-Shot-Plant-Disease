@@ -1,0 +1,16 @@
+__pycache__/
+.ipynb_checkpoints/
+.kaggle/
+.env
+*.pem
+*.key
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.pkl
+*.joblib
+*.parquet
+raw_images/
+raw_datasets/
+.venv/
